@@ -1,0 +1,1 @@
+Let seven consecutive daily check-ins mint a dated weekly badge that stacks into a monthly set on the member's profile, so an empty slot shows everyone the week they missed.
